@@ -7,7 +7,7 @@
 <p align="center">
   <img src="docs/images/hero.jpg" alt="The Neon theme" width="100%">
   <br>
-  <sub>Shown: <b>Neon</b>, Ondara's default theme · <code>omarchy-theme-set ondara-neon</code></sub>
+  <sub>Shown: <b>Ondara Neon</b>, the default theme · <code>omarchy-theme-set ondara-neon</code></sub>
 </p>
 
 <p align="center">
@@ -59,33 +59,38 @@ through them.
 
 ## The themes
 
+Some of these share a name with a theme Omarchy ships, such as Nord, Gruvbox,
+Tokyo Night and Catppuccin. They're Ondara's own versions with their own
+colors and wallpapers, and they don't replace Omarchy's. Both show up in the
+theme menu side by side: Omarchy's as "Nord", Ondara's as "Ondara Nord".
+
 A few of them, as they look in Omarchy:
 
 <table>
   <tr>
-    <td width="33%" align="center"><img src="docs/images/theme-tokyo-night.jpg" alt="Tokyo Night"><br>Tokyo Night</td>
-    <td width="33%" align="center"><img src="docs/images/theme-catppuccin-latte.jpg" alt="Catppuccin Latte"><br>Catppuccin Latte</td>
-    <td width="33%" align="center"><img src="docs/images/theme-dracula.jpg" alt="Dracula"><br>Dracula</td>
+    <td width="33%" align="center"><img src="docs/images/theme-tokyo-night.jpg" alt="Tokyo Night"><br>Ondara Tokyo Night</td>
+    <td width="33%" align="center"><img src="docs/images/theme-catppuccin-latte.jpg" alt="Catppuccin Latte"><br>Ondara Catppuccin Latte</td>
+    <td width="33%" align="center"><img src="docs/images/theme-dracula.jpg" alt="Dracula"><br>Ondara Dracula</td>
   </tr>
   <tr>
-    <td width="33%" align="center"><img src="docs/images/theme-gruvbox.jpg" alt="Gruvbox"><br>Gruvbox</td>
-    <td width="33%" align="center"><img src="docs/images/theme-kanagawa.jpg" alt="Kanagawa"><br>Kanagawa</td>
-    <td width="33%" align="center"><img src="docs/images/theme-everforest-light.jpg" alt="Everforest Light"><br>Everforest Light</td>
+    <td width="33%" align="center"><img src="docs/images/theme-gruvbox.jpg" alt="Gruvbox"><br>Ondara Gruvbox</td>
+    <td width="33%" align="center"><img src="docs/images/theme-kanagawa.jpg" alt="Kanagawa"><br>Ondara Kanagawa</td>
+    <td width="33%" align="center"><img src="docs/images/theme-everforest-light.jpg" alt="Everforest Light"><br>Ondara Everforest Light</td>
   </tr>
   <tr>
-    <td width="33%" align="center"><img src="docs/images/theme-nightfox.jpg" alt="Nightfox"><br>Nightfox</td>
-    <td width="33%" align="center"><img src="docs/images/theme-rose-pine.jpg" alt="Rosé Pine"><br>Rosé Pine</td>
-    <td width="33%" align="center"><img src="docs/images/theme-nord.jpg" alt="Nord"><br>Nord</td>
+    <td width="33%" align="center"><img src="docs/images/theme-nightfox.jpg" alt="Nightfox"><br>Ondara Nightfox</td>
+    <td width="33%" align="center"><img src="docs/images/theme-rose-pine.jpg" alt="Rosé Pine"><br>Ondara Rosé Pine</td>
+    <td width="33%" align="center"><img src="docs/images/theme-nord.jpg" alt="Nord"><br>Ondara Nord</td>
   </tr>
   <tr>
-    <td width="33%" align="center"><img src="docs/images/theme-solarized-dark.jpg" alt="Solarized Dark"><br>Solarized Dark</td>
-    <td width="33%" align="center"><img src="docs/images/theme-monokai-pro.jpg" alt="Monokai Pro"><br>Monokai Pro</td>
-    <td width="33%" align="center"><img src="docs/images/theme-hackerman.jpg" alt="Hackerman"><br>Hackerman</td>
+    <td width="33%" align="center"><img src="docs/images/theme-solarized-dark.jpg" alt="Solarized Dark"><br>Ondara Solarized Dark</td>
+    <td width="33%" align="center"><img src="docs/images/theme-monokai-pro.jpg" alt="Monokai Pro"><br>Ondara Monokai Pro</td>
+    <td width="33%" align="center"><img src="docs/images/theme-hackerman.jpg" alt="Hackerman"><br>Ondara Hackerman</td>
   </tr>
   <tr>
-    <td width="33%" align="center"><img src="docs/images/theme-night-shift.jpg" alt="Night Shift"><br>Night Shift</td>
-    <td width="33%" align="center"><img src="docs/images/theme-neon.jpg" alt="Neon"><br>Neon</td>
-    <td width="33%" align="center"><img src="docs/images/theme-github-dark.jpg" alt="GitHub Dark"><br>GitHub Dark</td>
+    <td width="33%" align="center"><img src="docs/images/theme-night-shift.jpg" alt="Night Shift"><br>Ondara Night Shift</td>
+    <td width="33%" align="center"><img src="docs/images/theme-neon.jpg" alt="Neon"><br>Ondara Neon</td>
+    <td width="33%" align="center"><img src="docs/images/theme-github-dark.jpg" alt="GitHub Dark"><br>Ondara GitHub Dark</td>
   </tr>
 </table>
 
@@ -94,39 +99,39 @@ A few of them, as they look in Omarchy:
 
 | Theme | Style | Command |
 |---|---|---|
-| Ayu Mirage | dark | `omarchy-theme-set ondara-ayu-mirage` |
-| Catppuccin | dark | `omarchy-theme-set ondara-catppuccin` |
-| Catppuccin Latte | light | `omarchy-theme-set ondara-catppuccin-latte` |
-| Dark | dark | `omarchy-theme-set ondara-dark` |
-| Dracula | dark | `omarchy-theme-set ondara-dracula` |
-| Everforest | dark | `omarchy-theme-set ondara-everforest` |
-| Everforest Light | light | `omarchy-theme-set ondara-everforest-light` |
-| Flexoki Light | light | `omarchy-theme-set ondara-flexoki-light` |
-| GitHub Dark | dark | `omarchy-theme-set ondara-github-dark` |
-| GitHub Light | light | `omarchy-theme-set ondara-github-light` |
-| Gruvbox | dark | `omarchy-theme-set ondara-gruvbox` |
-| Gruvbox Light | light | `omarchy-theme-set ondara-gruvbox-light` |
-| Hackerman | dark | `omarchy-theme-set ondara-hackerman` |
-| Kanagawa | dark | `omarchy-theme-set ondara-kanagawa` |
-| Kanagawa Lotus | light | `omarchy-theme-set ondara-kanagawa-lotus` |
-| Material Palenight | dark | `omarchy-theme-set ondara-palenight` |
-| Monokai Pro | dark | `omarchy-theme-set ondara-monokai-pro` |
-| Neon | dark | `omarchy-theme-set ondara-neon` |
-| Night Owl | dark | `omarchy-theme-set ondara-night-owl` |
-| Night Shift | dark | `omarchy-theme-set ondara-night-shift` |
-| Nightfox | dark | `omarchy-theme-set ondara-nightfox` |
-| Nord | dark | `omarchy-theme-set ondara-nord` |
-| One Dark | dark | `omarchy-theme-set ondara-one-dark` |
-| One Light | light | `omarchy-theme-set ondara-one-light` |
-| Rosé Pine | light | `omarchy-theme-set ondara-rose-pine` |
-| Solaris Dark | dark | `omarchy-theme-set ondara-solaris-dark` |
-| Solaris Light | light | `omarchy-theme-set ondara-solaris-light` |
-| Solarized Dark | dark | `omarchy-theme-set ondara-solarized-dark` |
-| Solarized Light | light | `omarchy-theme-set ondara-solarized-light` |
-| Sora | dark | `omarchy-theme-set ondara-sora` |
-| Tokyo Night | dark | `omarchy-theme-set ondara-tokyo-night` |
-| Tokyo Night Day | light | `omarchy-theme-set ondara-tokyo-night-day` |
-| White | light | `omarchy-theme-set ondara-white` |
+| Ondara Ayu Mirage | dark | `omarchy-theme-set ondara-ayu-mirage` |
+| Ondara Catppuccin | dark | `omarchy-theme-set ondara-catppuccin` |
+| Ondara Catppuccin Latte | light | `omarchy-theme-set ondara-catppuccin-latte` |
+| Ondara Dark | dark | `omarchy-theme-set ondara-dark` |
+| Ondara Dracula | dark | `omarchy-theme-set ondara-dracula` |
+| Ondara Everforest | dark | `omarchy-theme-set ondara-everforest` |
+| Ondara Everforest Light | light | `omarchy-theme-set ondara-everforest-light` |
+| Ondara Flexoki Light | light | `omarchy-theme-set ondara-flexoki-light` |
+| Ondara GitHub Dark | dark | `omarchy-theme-set ondara-github-dark` |
+| Ondara GitHub Light | light | `omarchy-theme-set ondara-github-light` |
+| Ondara Gruvbox | dark | `omarchy-theme-set ondara-gruvbox` |
+| Ondara Gruvbox Light | light | `omarchy-theme-set ondara-gruvbox-light` |
+| Ondara Hackerman | dark | `omarchy-theme-set ondara-hackerman` |
+| Ondara Kanagawa | dark | `omarchy-theme-set ondara-kanagawa` |
+| Ondara Kanagawa Lotus | light | `omarchy-theme-set ondara-kanagawa-lotus` |
+| Ondara Material Palenight | dark | `omarchy-theme-set ondara-palenight` |
+| Ondara Monokai Pro | dark | `omarchy-theme-set ondara-monokai-pro` |
+| Ondara Neon | dark | `omarchy-theme-set ondara-neon` |
+| Ondara Night Owl | dark | `omarchy-theme-set ondara-night-owl` |
+| Ondara Night Shift | dark | `omarchy-theme-set ondara-night-shift` |
+| Ondara Nightfox | dark | `omarchy-theme-set ondara-nightfox` |
+| Ondara Nord | dark | `omarchy-theme-set ondara-nord` |
+| Ondara One Dark | dark | `omarchy-theme-set ondara-one-dark` |
+| Ondara One Light | light | `omarchy-theme-set ondara-one-light` |
+| Ondara Rosé Pine | light | `omarchy-theme-set ondara-rose-pine` |
+| Ondara Solaris Dark | dark | `omarchy-theme-set ondara-solaris-dark` |
+| Ondara Solaris Light | light | `omarchy-theme-set ondara-solaris-light` |
+| Ondara Solarized Dark | dark | `omarchy-theme-set ondara-solarized-dark` |
+| Ondara Solarized Light | light | `omarchy-theme-set ondara-solarized-light` |
+| Ondara Sora | dark | `omarchy-theme-set ondara-sora` |
+| Ondara Tokyo Night | dark | `omarchy-theme-set ondara-tokyo-night` |
+| Ondara Tokyo Night Day | light | `omarchy-theme-set ondara-tokyo-night-day` |
+| Ondara White | light | `omarchy-theme-set ondara-white` |
 
 </details>
 
