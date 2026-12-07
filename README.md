@@ -59,7 +59,7 @@ through them.
 
 ## The themes
 
-A few of them, as they look in Ondara:
+A few of them, as they look in Omarchy:
 
 <table>
   <tr>
