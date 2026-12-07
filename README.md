@@ -6,6 +6,8 @@
 
 <p align="center">
   <img src="docs/images/hero.jpg" alt="The Neon theme" width="100%">
+  <br>
+  <sub>Shown: <b>Neon</b>, Ondara's default theme · <code>omarchy-theme-set ondara-neon</code></sub>
 </p>
 
 <p align="center">
