@@ -1,13 +1,13 @@
 <h1 align="center">Ondara themes for Omarchy</h1>
 
 <p align="center">
-  <b>33 hand-tuned themes, wallpapers included, installed into <a href="https://omarchy.org">Omarchy</a> with one command.</b>
+  <b>33 hand-tuned themes, wallpapers included, for <a href="https://omarchy.org">Omarchy</a>. Install one from its URL, or all of them with one command.</b>
 </p>
 
 <p align="center">
   <img src="docs/images/hero.jpg" alt="The Neon theme" width="100%">
   <br>
-  <sub>Shown: <b>Ondara Neon</b>, the default theme · <code>omarchy-theme-set ondara-neon</code></sub>
+  <sub>Shown: <b>Ondara Neon</b>, the default theme · <code>omarchy theme set ondara-neon</code></sub>
 </p>
 
 <p align="center">
@@ -24,6 +24,58 @@ packaged for Omarchy. Each one is named `ondara-<name>` (shown as
 own themes.
 
 ## Install
+
+### One theme, from its URL
+
+Every theme has its own repo, so Omarchy can install it straight from a URL,
+with nothing to download first:
+
+```sh
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-shibuya-theme
+```
+
+That installs the theme and switches to it. Each theme's URL is
+`https://github.com/tmac2k/omarchy-ondara-<name>-theme`:
+
+```sh
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ayu-mirage-theme        # Ondara Ayu Mirage (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-chalk-theme             # Ondara Chalk (light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-dark-theme              # Ondara Dark (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-dracula-theme           # Ondara Dracula (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ember-theme             # Ondara Ember (dark, based on Gruvbox)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ember-light-theme       # Ondara Ember Light (light, based on Gruvbox Light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-fjord-theme             # Ondara Fjord (dark, based on Nord)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-github-dark-theme       # Ondara GitHub Dark (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-github-light-theme      # Ondara GitHub Light (light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-lavender-dawn-theme     # Ondara Lavender Dawn (light, based on Catppuccin Latte)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-lavender-dusk-theme     # Ondara Lavender Dusk (dark, based on Catppuccin Mocha)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-mainframe-theme         # Ondara Mainframe (dark, based on Omarchy's Hackerman)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-palenight-theme         # Ondara Material Palenight (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-monokai-pro-theme       # Ondara Monokai Pro (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-mossbank-theme          # Ondara Mossbank (dark, based on Everforest)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-mossbank-light-theme    # Ondara Mossbank Light (light, based on Everforest Light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-neon-theme              # Ondara Neon (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-night-owl-theme         # Ondara Night Owl (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-night-shift-theme       # Ondara Night Shift (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-nightfox-theme          # Ondara Nightfox (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-one-dark-theme          # Ondara One Dark (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-one-light-theme         # Ondara One Light (light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-parchment-theme         # Ondara Parchment (light, based on Flexoki Light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-petal-theme             # Ondara Petal (light, based on Rosé Pine Dawn)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-shibuya-theme           # Ondara Shibuya (dark, based on Tokyo Night)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-shibuya-day-theme       # Ondara Shibuya Day (light, based on Tokyo Night Day)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-solaris-dark-theme      # Ondara Solaris Dark (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-solaris-light-theme     # Ondara Solaris Light (light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-solarized-dark-theme    # Ondara Solarized Dark (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-solarized-light-theme   # Ondara Solarized Light (light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-sora-theme              # Ondara Sora (dark)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ukiyo-theme             # Ondara Ukiyo (dark, based on Kanagawa)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-ukiyo-day-theme         # Ondara Ukiyo Day (light, based on Kanagawa Lotus)
+```
+
+`omarchy theme update` keeps themes installed this way up to date.
+
+### All 33 at once
 
 On your Omarchy machine, open a terminal and run:
 
@@ -49,14 +101,63 @@ curl -fsSL https://raw.githubusercontent.com/tmac2k/ondara-omarchy/main/install.
 Open Omarchy's theme menu with **Super + Ctrl + Shift + Space** and pick
 any theme starting with **Ondara**.
 
-Or from a terminal:
+Or switch from a terminal with `omarchy theme set`, followed by the theme's
+name:
 
 ```sh
-omarchy-theme-set ondara-shibuya
+omarchy theme set ondara-shibuya
 ```
+
+Every Ondara theme's name is `ondara-` followed by the theme, in lowercase
+with dashes. The name shown in the menu works too, in quotes:
+`omarchy theme set "Ondara Shibuya"`. To see every theme you have installed,
+run `omarchy theme list`.
 
 Each theme comes with its own wallpapers. **Super + Ctrl + Space** steps
 through them.
+
+### The command for every theme
+
+Once a theme is installed, copy its line and run it to switch to it:
+
+```sh
+omarchy theme set ondara-ayu-mirage        # Ondara Ayu Mirage (dark)
+omarchy theme set ondara-chalk             # Ondara Chalk (light)
+omarchy theme set ondara-dark              # Ondara Dark (dark)
+omarchy theme set ondara-dracula           # Ondara Dracula (dark)
+omarchy theme set ondara-ember             # Ondara Ember (dark, based on Gruvbox)
+omarchy theme set ondara-ember-light       # Ondara Ember Light (light, based on Gruvbox Light)
+omarchy theme set ondara-fjord             # Ondara Fjord (dark, based on Nord)
+omarchy theme set ondara-github-dark       # Ondara GitHub Dark (dark)
+omarchy theme set ondara-github-light      # Ondara GitHub Light (light)
+omarchy theme set ondara-lavender-dawn     # Ondara Lavender Dawn (light, based on Catppuccin Latte)
+omarchy theme set ondara-lavender-dusk     # Ondara Lavender Dusk (dark, based on Catppuccin Mocha)
+omarchy theme set ondara-mainframe         # Ondara Mainframe (dark, based on Omarchy's Hackerman)
+omarchy theme set ondara-palenight         # Ondara Material Palenight (dark)
+omarchy theme set ondara-monokai-pro       # Ondara Monokai Pro (dark)
+omarchy theme set ondara-mossbank          # Ondara Mossbank (dark, based on Everforest)
+omarchy theme set ondara-mossbank-light    # Ondara Mossbank Light (light, based on Everforest Light)
+omarchy theme set ondara-neon              # Ondara Neon (dark)
+omarchy theme set ondara-night-owl         # Ondara Night Owl (dark)
+omarchy theme set ondara-night-shift       # Ondara Night Shift (dark)
+omarchy theme set ondara-nightfox          # Ondara Nightfox (dark)
+omarchy theme set ondara-one-dark          # Ondara One Dark (dark)
+omarchy theme set ondara-one-light         # Ondara One Light (light)
+omarchy theme set ondara-parchment         # Ondara Parchment (light, based on Flexoki Light)
+omarchy theme set ondara-petal             # Ondara Petal (light, based on Rosé Pine Dawn)
+omarchy theme set ondara-shibuya           # Ondara Shibuya (dark, based on Tokyo Night)
+omarchy theme set ondara-shibuya-day       # Ondara Shibuya Day (light, based on Tokyo Night Day)
+omarchy theme set ondara-solaris-dark      # Ondara Solaris Dark (dark)
+omarchy theme set ondara-solaris-light     # Ondara Solaris Light (light)
+omarchy theme set ondara-solarized-dark    # Ondara Solarized Dark (dark)
+omarchy theme set ondara-solarized-light   # Ondara Solarized Light (light)
+omarchy theme set ondara-sora              # Ondara Sora (dark)
+omarchy theme set ondara-ukiyo             # Ondara Ukiyo (dark, based on Kanagawa)
+omarchy theme set ondara-ukiyo-day         # Ondara Ukiyo Day (light, based on Kanagawa Lotus)
+```
+
+<sub>On an older Omarchy without the `omarchy` command, use
+`omarchy-theme-set` instead, e.g. `omarchy-theme-set ondara-shibuya`.</sub>
 
 ## The themes
 
@@ -100,39 +201,39 @@ A few of them, as they look in Omarchy:
 
 | Theme | Based on | Style | Command |
 |---|---|---|---|
-| Ondara Ayu Mirage |  | dark | `omarchy-theme-set ondara-ayu-mirage` |
-| Ondara Chalk |  | light | `omarchy-theme-set ondara-chalk` |
-| Ondara Dark |  | dark | `omarchy-theme-set ondara-dark` |
-| Ondara Dracula |  | dark | `omarchy-theme-set ondara-dracula` |
-| Ondara Ember | Gruvbox | dark | `omarchy-theme-set ondara-ember` |
-| Ondara Ember Light | Gruvbox Light | light | `omarchy-theme-set ondara-ember-light` |
-| Ondara Fjord | Nord | dark | `omarchy-theme-set ondara-fjord` |
-| Ondara GitHub Dark |  | dark | `omarchy-theme-set ondara-github-dark` |
-| Ondara GitHub Light |  | light | `omarchy-theme-set ondara-github-light` |
-| Ondara Lavender Dawn | Catppuccin Latte | light | `omarchy-theme-set ondara-lavender-dawn` |
-| Ondara Lavender Dusk | Catppuccin Mocha | dark | `omarchy-theme-set ondara-lavender-dusk` |
-| Ondara Mainframe | Omarchy's Hackerman | dark | `omarchy-theme-set ondara-mainframe` |
-| Ondara Material Palenight |  | dark | `omarchy-theme-set ondara-palenight` |
-| Ondara Monokai Pro |  | dark | `omarchy-theme-set ondara-monokai-pro` |
-| Ondara Mossbank | Everforest | dark | `omarchy-theme-set ondara-mossbank` |
-| Ondara Mossbank Light | Everforest Light | light | `omarchy-theme-set ondara-mossbank-light` |
-| Ondara Neon |  | dark | `omarchy-theme-set ondara-neon` |
-| Ondara Night Owl |  | dark | `omarchy-theme-set ondara-night-owl` |
-| Ondara Night Shift |  | dark | `omarchy-theme-set ondara-night-shift` |
-| Ondara Nightfox |  | dark | `omarchy-theme-set ondara-nightfox` |
-| Ondara One Dark |  | dark | `omarchy-theme-set ondara-one-dark` |
-| Ondara One Light |  | light | `omarchy-theme-set ondara-one-light` |
-| Ondara Parchment | Flexoki Light | light | `omarchy-theme-set ondara-parchment` |
-| Ondara Petal | Rosé Pine Dawn | light | `omarchy-theme-set ondara-petal` |
-| Ondara Shibuya | Tokyo Night | dark | `omarchy-theme-set ondara-shibuya` |
-| Ondara Shibuya Day | Tokyo Night Day | light | `omarchy-theme-set ondara-shibuya-day` |
-| Ondara Solaris Dark |  | dark | `omarchy-theme-set ondara-solaris-dark` |
-| Ondara Solaris Light |  | light | `omarchy-theme-set ondara-solaris-light` |
-| Ondara Solarized Dark |  | dark | `omarchy-theme-set ondara-solarized-dark` |
-| Ondara Solarized Light |  | light | `omarchy-theme-set ondara-solarized-light` |
-| Ondara Sora |  | dark | `omarchy-theme-set ondara-sora` |
-| Ondara Ukiyo | Kanagawa | dark | `omarchy-theme-set ondara-ukiyo` |
-| Ondara Ukiyo Day | Kanagawa Lotus | light | `omarchy-theme-set ondara-ukiyo-day` |
+| Ondara Ayu Mirage |  | dark | `omarchy theme set ondara-ayu-mirage` |
+| Ondara Chalk |  | light | `omarchy theme set ondara-chalk` |
+| Ondara Dark |  | dark | `omarchy theme set ondara-dark` |
+| Ondara Dracula |  | dark | `omarchy theme set ondara-dracula` |
+| Ondara Ember | Gruvbox | dark | `omarchy theme set ondara-ember` |
+| Ondara Ember Light | Gruvbox Light | light | `omarchy theme set ondara-ember-light` |
+| Ondara Fjord | Nord | dark | `omarchy theme set ondara-fjord` |
+| Ondara GitHub Dark |  | dark | `omarchy theme set ondara-github-dark` |
+| Ondara GitHub Light |  | light | `omarchy theme set ondara-github-light` |
+| Ondara Lavender Dawn | Catppuccin Latte | light | `omarchy theme set ondara-lavender-dawn` |
+| Ondara Lavender Dusk | Catppuccin Mocha | dark | `omarchy theme set ondara-lavender-dusk` |
+| Ondara Mainframe | Omarchy's Hackerman | dark | `omarchy theme set ondara-mainframe` |
+| Ondara Material Palenight |  | dark | `omarchy theme set ondara-palenight` |
+| Ondara Monokai Pro |  | dark | `omarchy theme set ondara-monokai-pro` |
+| Ondara Mossbank | Everforest | dark | `omarchy theme set ondara-mossbank` |
+| Ondara Mossbank Light | Everforest Light | light | `omarchy theme set ondara-mossbank-light` |
+| Ondara Neon |  | dark | `omarchy theme set ondara-neon` |
+| Ondara Night Owl |  | dark | `omarchy theme set ondara-night-owl` |
+| Ondara Night Shift |  | dark | `omarchy theme set ondara-night-shift` |
+| Ondara Nightfox |  | dark | `omarchy theme set ondara-nightfox` |
+| Ondara One Dark |  | dark | `omarchy theme set ondara-one-dark` |
+| Ondara One Light |  | light | `omarchy theme set ondara-one-light` |
+| Ondara Parchment | Flexoki Light | light | `omarchy theme set ondara-parchment` |
+| Ondara Petal | Rosé Pine Dawn | light | `omarchy theme set ondara-petal` |
+| Ondara Shibuya | Tokyo Night | dark | `omarchy theme set ondara-shibuya` |
+| Ondara Shibuya Day | Tokyo Night Day | light | `omarchy theme set ondara-shibuya-day` |
+| Ondara Solaris Dark |  | dark | `omarchy theme set ondara-solaris-dark` |
+| Ondara Solaris Light |  | light | `omarchy theme set ondara-solaris-light` |
+| Ondara Solarized Dark |  | dark | `omarchy theme set ondara-solarized-dark` |
+| Ondara Solarized Light |  | light | `omarchy theme set ondara-solarized-light` |
+| Ondara Sora |  | dark | `omarchy theme set ondara-sora` |
+| Ondara Ukiyo | Kanagawa | dark | `omarchy theme set ondara-ukiyo` |
+| Ondara Ukiyo Day | Kanagawa Lotus | light | `omarchy theme set ondara-ukiyo-day` |
 
 </details>
 
