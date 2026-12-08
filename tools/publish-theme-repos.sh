@@ -63,6 +63,8 @@ python3 -I "$work/src/tools/export-omarchy.py" "$work/export" ${ids[@]+"${ids[@]
 renames="$(python3 -I "$work/src/tools/export-omarchy.py" --renames 2>/dev/null || true)"
 old_id_of() { awk -v n="ondara-$1" '$2 == n { sub(/^ondara-/, "", $1); print $1 }' <<<"$renames"; }
 source_name() { sed -n 's/^name = "\(.*\)"$/\1/p' "$work/src/themes/$1/colors.toml" | head -1; }
+# The "Based on" column of this repo's README theme table, by theme id.
+based_on_of() { awk -F' *[|] *' -v cmd="\`omarchy theme set ondara-$1\`" '$5 == cmd { print $3; exit }' "$HERE/README.md"; }
 title() { awk -F- '{ for (i = 1; i <= NF; i++) $i = toupper(substr($i, 1, 1)) substr($i, 2); print }' <<<"$1"; }
 
 write_readme() {
@@ -97,7 +99,7 @@ omarchy theme set ondara-$id
 **Super + Ctrl + Space** steps through its wallpapers, and
 \`omarchy theme update\` keeps it up to date.
 
-Want all 33 Ondara themes? See
+Want all 34 Ondara themes? See
 [ondara-omarchy](https://github.com/tmac2k/ondara-omarchy).
 
 ## License
@@ -114,8 +116,12 @@ for src in "$work/export"/ondara-*/; do
   repo="omarchy-ondara-$id-theme"
   dir="$out/$repo"
   old_id="$(old_id_of "$id")"
-  if [[ -n $old_id ]]; then
+  if [[ -n $old_id && -f $work/src/themes/$old_id/colors.toml ]]; then
+    # 0.6.0: the folder still had the palette's id and name.
     name="$(title "$id")"; based_on="$(source_name "$old_id")"
+  elif [[ -n $old_id ]]; then
+    # 0.7.0 on: the folder and name are Ondara's; the palette is in the README.
+    name="$(source_name "$id")"; based_on="$(based_on_of "$id")"
   else
     name="$(source_name "$id")"; based_on=""
   fi

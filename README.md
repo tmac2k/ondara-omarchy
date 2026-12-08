@@ -1,7 +1,7 @@
 <h1 align="center">Ondara themes for Omarchy</h1>
 
 <p align="center">
-  <b>33 hand-tuned themes, wallpapers included, for <a href="https://omarchy.org">Omarchy</a>. Install one from its URL, or all of them with one command.</b>
+  <b>34 hand-tuned themes, wallpapers included, for <a href="https://omarchy.org">Omarchy</a>. Install one from its URL, or all of them with one command.</b>
 </p>
 
 <p align="center">
@@ -47,6 +47,7 @@ omarchy theme install https://github.com/tmac2k/omarchy-ondara-ember-light-theme
 omarchy theme install https://github.com/tmac2k/omarchy-ondara-fjord-theme             # Ondara Fjord (dark, based on Nord)
 omarchy theme install https://github.com/tmac2k/omarchy-ondara-github-dark-theme       # Ondara GitHub Dark (dark)
 omarchy theme install https://github.com/tmac2k/omarchy-ondara-github-light-theme      # Ondara GitHub Light (light)
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-haze-theme              # Ondara Haze (dark)
 omarchy theme install https://github.com/tmac2k/omarchy-ondara-lavender-dawn-theme     # Ondara Lavender Dawn (light, based on Catppuccin Latte)
 omarchy theme install https://github.com/tmac2k/omarchy-ondara-lavender-dusk-theme     # Ondara Lavender Dusk (dark, based on Catppuccin Mocha)
 omarchy theme install https://github.com/tmac2k/omarchy-ondara-mainframe-theme         # Ondara Mainframe (dark, based on Omarchy's Hackerman)
@@ -75,7 +76,7 @@ omarchy theme install https://github.com/tmac2k/omarchy-ondara-ukiyo-day-theme  
 
 `omarchy theme update` keeps themes installed this way up to date.
 
-### All 33 at once
+### All 34 at once
 
 On your Omarchy machine, open a terminal and run:
 
@@ -85,7 +86,7 @@ cd ondara-omarchy
 ./install.sh
 ```
 
-That's it. All 33 themes are now in Omarchy's theme menu.
+That's it. All 34 themes are now in Omarchy's theme menu.
 
 <details>
 <summary>Or without cloning, in one line</summary>
@@ -130,6 +131,7 @@ omarchy theme set ondara-ember-light       # Ondara Ember Light (light, based on
 omarchy theme set ondara-fjord             # Ondara Fjord (dark, based on Nord)
 omarchy theme set ondara-github-dark       # Ondara GitHub Dark (dark)
 omarchy theme set ondara-github-light      # Ondara GitHub Light (light)
+omarchy theme set ondara-haze              # Ondara Haze (dark)
 omarchy theme set ondara-lavender-dawn     # Ondara Lavender Dawn (light, based on Catppuccin Latte)
 omarchy theme set ondara-lavender-dusk     # Ondara Lavender Dusk (dark, based on Catppuccin Mocha)
 omarchy theme set ondara-mainframe         # Ondara Mainframe (dark, based on Omarchy's Hackerman)
@@ -197,7 +199,7 @@ A few of them, as they look in Omarchy:
 </table>
 
 <details>
-<summary><b>All 33 themes</b>, with the palette each is based on and its command</summary>
+<summary><b>All 34 themes</b>, with the palette each is based on and its command</summary>
 
 | Theme | Based on | Style | Command |
 |---|---|---|---|
@@ -210,6 +212,7 @@ A few of them, as they look in Omarchy:
 | Ondara Fjord | Nord | dark | `omarchy theme set ondara-fjord` |
 | Ondara GitHub Dark |  | dark | `omarchy theme set ondara-github-dark` |
 | Ondara GitHub Light |  | light | `omarchy theme set ondara-github-light` |
+| Ondara Haze |  | dark | `omarchy theme set ondara-haze` |
 | Ondara Lavender Dawn | Catppuccin Latte | light | `omarchy theme set ondara-lavender-dawn` |
 | Ondara Lavender Dusk | Catppuccin Mocha | dark | `omarchy theme set ondara-lavender-dusk` |
 | Ondara Mainframe | Omarchy's Hackerman | dark | `omarchy theme set ondara-mainframe` |

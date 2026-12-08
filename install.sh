@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Installs the Ondara themes into Omarchy.
 #
-#   ./install.sh                     install all 33 themes
+#   ./install.sh                     install all 34 themes
 #   ./install.sh dracula fjord       install only these
 #   ./install.sh --set neon          install all, then switch to Ondara Neon
 #   ./install.sh --uninstall         remove every Ondara theme
@@ -16,8 +16,8 @@ set -euo pipefail
 
 # The ondara-themes release to install. The download is checked against this
 # SHA-256 before anything is unpacked.
-THEMES_VERSION="0.6.0"
-THEMES_SHA256="6a62577ea067d25b8a7901174037a758fb7ffbb1f09bbe8d7ec6b2ac62557f14"
+THEMES_VERSION="0.8.0"
+THEMES_SHA256="4e847ca4ccf3fa5f1c04a7536092e0db3ddad5469fc9118184a44ecbd639d226"
 THEMES_URL="https://github.com/tmac2k/ondara-themes/archive/refs/tags/v${THEMES_VERSION}.tar.gz"
 
 DEST="${OMARCHY_THEMES_DIR:-$HOME/.config/omarchy/themes}"
