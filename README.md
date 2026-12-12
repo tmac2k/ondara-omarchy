@@ -248,6 +248,36 @@ A few of them, as they look in Omarchy:
 ./install.sh --help              # show every option
 ```
 
+## Your own themes and wallpapers
+
+Keep themes, or extra wallpapers for an Ondara theme, in a git repository of
+your own laid out like
+[ondara-custom-themes](https://github.com/tmac2k/ondara-custom-themes), and
+give the installer its URL:
+
+```sh
+./install.sh --custom git@github.com:you/your-themes.git
+```
+
+It's cloned with your own git credentials, so the repository can be private.
+From it the installer takes only colors, `light.mode` and images:
+
+- A theme with `extends` (for example `"extends": "haze"`) adds its wallpapers
+  to that Ondara theme, in `~/.config/omarchy/backgrounds/ondara-haze/`, where
+  Omarchy shows them beside the theme's own.
+- Any other theme, and each Omarchy theme the collection lists, gets its own
+  folder in `~/.config/omarchy/themes/`. A theme you already have under the
+  same name is left as it is.
+
+The URL is remembered, so every later `./install.sh` syncs the collection too:
+new entries are added, changed ones updated, and ones you've taken out of it
+removed. Only what the collection added is ever removed, never your own
+wallpapers or themes. To remove everything it added and forget the URL:
+
+```sh
+./install.sh --no-custom
+```
+
 ## Update
 
 Get the latest version and run the installer again:
@@ -270,7 +300,8 @@ Switch to a non-Ondara theme first, then run:
 ./install.sh --uninstall
 ```
 
-This removes every `ondara-*` theme the installer added, and nothing else.
+This removes every `ondara-*` theme the installer added, and whatever a
+custom collection added, and nothing else.
 
 ## What it does
 
@@ -284,7 +315,8 @@ The installer:
 3. Leaves everything else alone. It never touches Omarchy's own themes, and
    it never overwrites an `ondara-*` folder it didn't create.
 
-It needs `curl`, `tar` and `python3`, which Omarchy already includes.
+It needs `curl`, `tar` and `python3`, which Omarchy already includes, and
+`git` for a custom collection.
 
 ## License
 
