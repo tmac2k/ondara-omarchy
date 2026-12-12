@@ -16,8 +16,8 @@ set -euo pipefail
 
 # The ondara-themes release to install. The download is checked against this
 # SHA-256 before anything is unpacked.
-THEMES_VERSION="0.8.0"
-THEMES_SHA256="4e847ca4ccf3fa5f1c04a7536092e0db3ddad5469fc9118184a44ecbd639d226"
+THEMES_VERSION="0.8.1"
+THEMES_SHA256="f28a2cdd125c4d7129cae3c40ef7e87901c2d3757f0c8c119105ff4fe9e18123"
 THEMES_URL="https://github.com/tmac2k/ondara-themes/archive/refs/tags/v${THEMES_VERSION}.tar.gz"
 
 DEST="${OMARCHY_THEMES_DIR:-$HOME/.config/omarchy/themes}"
